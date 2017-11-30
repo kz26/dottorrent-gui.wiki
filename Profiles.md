@@ -2,11 +2,13 @@ Dottorrent-gui supports the import and export of profiles, which makes it easy f
 
 ```json
 {
-    "trackers": [list of strings],
-    "web_seeds": [list of strings],
-    "exclude": [list of strings],  # filename exclusion patterns
-    "private": boolean,
-    "source": string  # source string
-    "compute_md5": boolean
+    "trackers": ["list of strings"],
+    "web_seeds": ["list of strings"],
+    "exclude": ["list of strings"],
+    "private": true,
+    "source": "string",
+    "compute_md5": false
 }
 ```
+
+`exclude` refers to filename exclusion patterns; `source` refers to the optional source string to be embedded in the torrent file.
