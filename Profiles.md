@@ -2,9 +2,9 @@ Dottorrent-gui supports the import and export of profiles, which makes it easy f
 
 ```json
 {
-    "trackers": ["list of strings"],
-    "web_seeds": ["list of strings"],
-    "exclude": ["list of strings"],
+    "trackers": ["list", "of", "strings"],
+    "web_seeds": ["list", "of", "strings"],
+    "exclude": ["list", "of", "strings"],
     "private": true,
     "source": "string",
     "compute_md5": false
